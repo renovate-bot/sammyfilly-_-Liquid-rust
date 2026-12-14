@@ -549,9 +549,9 @@ dependencies = [
 
 [[package]]
 name = "itertools"
-version = "0.11.0"
+version = "0.16.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b1c173a5686ce8bfa551b3563d0c2170bf24ca44da99c7ca4bfdab5418c3fe57"
+checksum = "de7aab33a5f321dcd218eee5771b2b5fab21fcc09c39b40b7e2adb8fd882bfe8"
 dependencies = [
  "either",
 ]
@@ -641,7 +641,7 @@ name = "liquid-core"
 version = "0.26.4"
 dependencies = [
  "anymap2",
- "itertools 0.11.0",
+ "itertools 0.16.0",
  "kstring",
  "liquid-derive",
  "num-traits",
@@ -675,7 +675,7 @@ name = "liquid-lib"
 version = "0.26.4"
 dependencies = [
  "deunicode",
- "itertools 0.11.0",
+ "itertools 0.16.0",
  "liquid-core",
  "once_cell",
  "percent-encoding",
